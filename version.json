@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.40",
-    "changelog":  "Abrir WhatsApp mostra imagens; envio de midia volta ao tempo da 1.9.38; so texto nao para.",
-    "sha256":  "d1ed0022d412b8267170f184e58dc944bd2e7a6f51f55fa295273b65df81c39f",
-    "assinatura":  "GfGwStLd8dlE4CFi+cE8z3BU0T0VfRjcJGJi3ktMEC5S7RhqNDnVVIHBoe4ccj/JaX7nEE0oqP/DnlRnGEtbDw=="
+    "version":  "1.9.41",
+    "changelog":  "Anexo de imagem sem o seletor novo do Chrome; sonda so avisa no sino, nao pausa campanha.",
+    "sha256":  "f6b378952f2590ce56620f322ad8087af6a853ed72979327e0b8319f04aaf943",
+    "assinatura":  "/Fbp9B/kw1LWXGXIrYWagyfKmSwaRj234PkgtN9ESZYD7Tvz7XE4cq25aH98FCX/WOLB7QjkbOpKE2T1FvuUCw=="
 }
