@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.41",
-    "changelog":  "Anexo de imagem sem o seletor novo do Chrome; sonda so avisa no sino, nao pausa campanha.",
-    "sha256":  "f6b378952f2590ce56620f322ad8087af6a853ed72979327e0b8319f04aaf943",
-    "assinatura":  "/Fbp9B/kw1LWXGXIrYWagyfKmSwaRj234PkgtN9ESZYD7Tvz7XE4cq25aH98FCX/WOLB7QjkbOpKE2T1FvuUCw=="
+    "version":  "1.9.42",
+    "changelog":  "Reler o QR de canal que caiu apaga a sessao antiga: a conta volta inteira (texto e imagem).",
+    "sha256":  "3ed7ecb7f97c6b6e788087a417c180d996726daf5781d81af037bf6e2d76920c",
+    "assinatura":  "88iHuo+TCB/EFgTktzJh2D7VDPmky9VGOfF9olfNFuYa07sUF7lITGjjwkLgqei5M/kIGULaAaglEPzd2S0JDQ=="
 }
