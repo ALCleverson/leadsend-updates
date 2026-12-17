@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.42",
-    "changelog":  "Reler o QR de canal que caiu apaga a sessao antiga: a conta volta inteira (texto e imagem).",
-    "sha256":  "3ed7ecb7f97c6b6e788087a417c180d996726daf5781d81af037bf6e2d76920c",
-    "assinatura":  "88iHuo+TCB/EFgTktzJh2D7VDPmky9VGOfF9olfNFuYa07sUF7lITGjjwkLgqei5M/kIGULaAaglEPzd2S0JDQ=="
+    "version":  "1.9.43",
+    "changelog":  "Documento (PDF) sai com o nome original do arquivo, nao mais com o codigo interno.",
+    "sha256":  "ec7906529ea0cdcf207888b0836d03fcdedc2c8e5bfe699cb5dbdafbb8286647",
+    "assinatura":  "pBCw4h0r1Vu0ZQGxi73NvtjWnBNz97AXGkq6UfVp0qwLrx/4zsE87Wb9gxq5PIvwp3rD9x5ghT/w/01BbS8SAA=="
 }
