@@ -1,6 +1,6 @@
 {
-    "version":  "1.9.43",
-    "changelog":  "Documento (PDF) sai com o nome original do arquivo, nao mais com o codigo interno.",
-    "sha256":  "ec7906529ea0cdcf207888b0836d03fcdedc2c8e5bfe699cb5dbdafbb8286647",
-    "assinatura":  "pBCw4h0r1Vu0ZQGxi73NvtjWnBNz97AXGkq6UfVp0qwLrx/4zsE87Wb9gxq5PIvwp3rD9x5ghT/w/01BbS8SAA=="
+    "version":  "1.9.44",
+    "changelog":  "Sonda sai do Chrome do envio (fica a diaria); nunca anexa por cima de previa aberta.",
+    "sha256":  "3af3a99649eac81829290f0a9c335dda0cfac2adc1cff81242bc7a4f4db17a84",
+    "assinatura":  "M/w0XftmUvvXCtoelNwIPmt+hCh74jYmzmyX2psEc/YaonhafQe9ISwrJfhycuKu+QzKXTMaRz03jVuDSgx5BA=="
 }
